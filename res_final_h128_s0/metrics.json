@@ -1,0 +1,42 @@
+{
+  "parameters": {
+    "n_visible": 64,
+    "n_hidden": 128,
+    "k": 1,
+    "learning_rate": 0.05,
+    "batch_size": 64,
+    "epochs": 60,
+    "seed": 0,
+    "threshold": 8,
+    "init_std": 0.01,
+    "bias_init": "frequency",
+    "checkpoint_epochs": []
+  },
+  "split": {
+    "random_state": 42,
+    "train": 1078,
+    "validation": 359,
+    "test": 360
+  },
+  "train": {
+    "mse": 0.07390040359893867,
+    "log_pl_per_bit": -0.2889241151299517
+  },
+  "validation": {
+    "mse": 0.07323762750646073,
+    "log_pl_per_bit": -0.28753797271110654
+  },
+  "test": {
+    "mse": 0.0753680724599819,
+    "log_pl_per_bit": -0.2934642009395593
+  },
+  "training_seconds_without_metrics": 0.9010812630010605,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "threadpoolctl": "3.7.0"
+  }
+}
